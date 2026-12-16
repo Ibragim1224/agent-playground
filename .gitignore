@@ -1,0 +1,52 @@
+# .gitignore for Python projects
+# Lists files Git should NOT track: generated files, local tools, and secrets.
+
+# Byte-compiled / cached Python files (created automatically when code runs)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Packaging and build output
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+wheels/
+
+# Virtual environments (each developer makes their own)
+.venv/
+venv/
+env/
+ENV/
+
+# Test and coverage reports
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+
+# Type checker and linter caches
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local environment variables (often hold secrets - never commit them)
+.env
+.env.*
+# ...but do keep an example file that shows which variables are needed
+!.env.example
+
+# Editor and OS clutter
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
